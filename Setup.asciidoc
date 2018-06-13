@@ -79,6 +79,14 @@ In this course we will be using https://www.anaconda.com/download[Anaconda's wit
 
 I encourage you to explore creating and working with jupyter notebook to edit and display python code. 
 
-== Fork and Pull
+== Clone Your Fork
+
+At this point in time (if you have not done so already) you should go to tmux and choose a screen with a prompt available, and then clone _your own fork_ of this repo. 
+
+    cd /workspace
+    git clone yourgitid/cvcourse 
+
+Now you can go toyour browser and interact will all of the nutebooks I plan to share in this cours!
+
 
 
