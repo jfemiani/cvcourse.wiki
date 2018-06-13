@@ -1,0 +1,84 @@
+= Preferred Setup 
+
+My preference is that you each setup your systems to use [Docker](https://docker-curriculum.com/), which will allow the entire class to use the same virtual machine that I have configured to work properly in this https://github.com/jfemiani/cvcourse/blob/master/docker/Dockerfile[Dockerfile]. 
+
+[WARNING]
+====
+Miami University uses IP and DNS settings (see https://miamioh.teamdynamix.com/TDClient/KB/ArticleDet?ID=23404[MU's DNS Servers]) that conflict with docker, so you have to create this file on your computer
+
+./etc/docker/daemon.json
+[source,yaml,linenums]
+----
+{
+   "dns":"[10.2.3.245, 134.53.13.1]",
+   "bip":"192.168.2.5/24"
+}
+----
+
+* The `daemon.json` file is described https://docs.docker.com/v17.09/engine/userguide/networking/default_network/custom-docker0/[here]. 
+* The "bip" value may need to be changed, and should start with 10.x.x.x,  192.168.x.x, or 172.16.x.x--172.31.x.x for reasons explained https://www.ghacks.net/2011/04/29/why-your-home-router-is-192-168-1-1/[here]
+====
+
+
+= Fork and Watch this repo 
+I want you all to https://help.github.com/articles/fork-a-repo/[fork] this repo (see image:https://help.github.com/assets/images/help/repository/fork_button.jpg[Fork Button,200])  and watch it as well. 
+
+- By forking this repo, you have a personal copy that you can push changes to (please do not put public solutions to prioblem up though!). 
+- By watching this repo, you will be notified when I make changes so that you can pull them into your copy. See https://help.github.com/articles/syncing-a-fork/[Syncing a Fork]. 
+
+[IMPORTANT]
+====
+Whenever you see a problem, or want to improve something for this course, please do it on your fork and send me a https://help.github.com/articles/about-pull-requests/[Pull Request]
+====
+
+= Using the Container
+== Starting the Container
+If docker is installed, the the following script will start the container
+
+.cvcourse.bash
+[source,bash, linenums]
+----
+docker run -it \
+           -p 8888:8888 \ 
+           -v $HOME/path/for/course:/workspace \ 
+           jfemiani/cvcourse:latest 
+----
+
+I recommend that you write a shell script for that (it is a lot to remember). 
+
+- The `-it` option runs the machine with an _interactive teletype_ mode (with input and output)
+- The `-p` option publishes a port; now port `8888` on your host and port `8888` on your container are connected. 
+- The `-v` option mounts a volume from your host machine (at `$HOME/path/for/course`) to a path on you container (`/workspace`) so that any files you create or edit are available outside of the docker container. 
+
+== TMUX
+You will be running a server on the docker container, bu tyou may also want access to the terminal while the container is running. I reccomend using https://medium.com/actualize-network/a-minimalist-guide-to-tmux-13675fb160fa[`tmux`] when your container starts so that you can have multiple terminals.
+
+:experimental:
+:commandkey: &#8984;
+ 
+- When your container runs, start by typing `tmux`
+- Press kbd:[{commandkey} + b] or kbd:[Ctrl + b] and then kbd:[c]  to create additional terminals (shown at the bottom of your screen)
+- kbd:[{commandkey} + b] or kbd:[Ctrl + b] and then a number kbd:[0] through kbd:[9] to select a terminal
+
+It is also possible to split the window horizontally and vertically etc.
+
+== Jupyter Notbooks
+
+In one of the tmux screens of your docker container, type
+
+[source,bach,linenums]
+====
+cd /workspace
+jupyter notebook --allow-root
+====
+
+and click on the URL that it displays in order to open the notebook. 
+
+== Python
+In this course we will be using https://www.anaconda.com/download[Anaconda's with Python 3] and the http://jupyter.org/[JuPytR Notebook] to develop code.  
+
+I encourage you to explore creating and working with jupyter notebook to edit and display python code. 
+
+== Fork and Pull
+
+
