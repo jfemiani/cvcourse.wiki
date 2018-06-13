@@ -14,7 +14,7 @@ Assignments due dates will be posted on canvas.
 | 1  
 | Intro 
 | CVAA 1  
-| link:Intro[Intro], link:Setup[Setup]
+| link:Intro[intro], link:Setup[setup]
 
 | 2 | Formation and Filtering
 |
@@ -25,7 +25,7 @@ Assignments due dates will be posted on canvas.
 |
 
 | 4 | ...
-|
+|link:Exam1Studyguide[exam1]
 |
 
 |5 |Machine Learning Basics
@@ -33,7 +33,7 @@ Assignments due dates will be posted on canvas.
 |
 
 |6 |Recognition 
-|
+|link:Projec1[project 1]
 |
 
 |7 |...
@@ -41,7 +41,7 @@ Assignments due dates will be posted on canvas.
 |
 
 |8 |...
-|
+|link:Exam2StudyGuide[exam2]
 |
 
 |9 | Deep Learning
@@ -57,16 +57,19 @@ Assignments due dates will be posted on canvas.
 |
 
 | 12 | ...
-|
+|link:Exam3StudyGuide[exam3]
 |
 
 | 13 | Cameras, MultiView, Motion
-|
+|link:Project2[project 2]
 |
 
 | 14 | ...
+|link:Exam4StudyGuide[exam4]
 |
-|
+
+4+|
+Check the https://miamioh.edu/onestop/your-records/academic-records/final-exams/final-exam-schedule/index.html#/[Final Exam Schedule Online] 
 
 |===
 
