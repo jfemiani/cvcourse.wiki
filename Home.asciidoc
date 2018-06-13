@@ -4,10 +4,12 @@ By John C. Femiani {femianjc@miamioh.edu}
 Description::
 This is an introduction to computer vision applied to images and video. Topics including sensors and image formation, camera geometry, signal processing, feature detection,  tracking and motion estimation, scene understanding, image classification, segmentation, object detection, and deep learning. 
 
+
 Textbook:: 
-  **Required**: Szeliski's _"Computer Vision Algorithms and Applications"_ 
-   available http://szeliski.org/Book[online]
-   or from https://www.amazon.com/Computer-Vision-Algorithms-Applications-Science/dp/1848829345[Amazon] 
-  *Recommended*: Goodfellow's _"Deep Learning Book"_
-   avaliable http://www.deeplearningbook.org[online]
-   or from https://www.amazon.com/Deep-Learning-Adaptive-Computation-Machine/dp/0262035618[Amazon]
+ * Szeliski's _"Computer Vision Algorithms and Applications"_ 
+      available http://szeliski.org/Book[online]
+      or from https://www.amazon.com/Computer-Vision-Algorithms-Applications-Science/dp/1848829345[Amazon] 
+ * (optional) Goodfellow's _"Deep Learning Book"_
+      avaliable http://www.deeplearningbook.org[online]
+      or from https://www.amazon.com/Deep-Learning-Adaptive-Computation-Machine/dp/0262035618[Amazon]
+
