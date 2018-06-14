@@ -2,6 +2,11 @@
 
 My preference is that you each setup your systems to use https://docker-curriculum.com/[Docker], which will allow the entire class to use the same virtual machine that I have configured to work properly in this https://github.com/jfemiani/cvcourse/blob/master/docker/Dockerfile[Dockerfile]. 
 
+Docker may be a new concept to some of you -- docker allows you to run something similar to a virtual maching (called a container) that patches your host-machine so that it becomes a duplicate of the machine I have convigures (called an image). The image is specified via con Dockerfile, and all images are version-controlled just like sourcode in a git repository. This is an inexpensive way for software developers to make sure that the environment our code runs-on when it is deployed is as similar as possible to the environment it was developed for. It is also a good way for me to make sure that everyone in the class is using the same environment that I used when I built the hands-on labs. 
+
+In the pase docker installation has been a little bit tricky because you need to find the right version that for you host operating system, and the process of installation may be different on OSX, windows, or linux. On the plus side once you get docker installed you are good to go for this class. 
+
+
 [WARNING]
 ====
 Miami University uses IP and DNS settings (see https://miamioh.teamdynamix.com/TDClient/KB/ArticleDet?ID=23404[MU's DNS Servers]) that conflict with docker, so you have to create this file on your computer
@@ -14,10 +19,28 @@ Miami University uses IP and DNS settings (see https://miamioh.teamdynamix.com/T
    "bip":"192.168.2.5/24"
 }
 ----
-
 * The `daemon.json` file is described https://docs.docker.com/v17.09/engine/userguide/networking/default_network/custom-docker0/[here]. 
 * The "bip" value may need to be changed, and should start with 10.x.x.x,  192.168.x.x, or 172.16.x.x--172.31.x.x for reasons explained https://www.ghacks.net/2011/04/29/why-your-home-router-is-192-168-1-1/[here]
 ====
+
+
+[NOTE]
+====
+At some point in this class we may wish to do some deep learning. Deep learning uses largish datasets and solves huge optimiaztion problems to train neural neteorks. It is possible to do deep learening on a CPU-only setup, but it can be more than 30 times faster in practice (100s of times faster in theory) if you use a GPU to accelerate the process.
+
+Those of you who wish to do deep learning on a GPU can use a variety of cloud-based services 
+
+ - Google Cloud Platform 
+ - Paperspace 
+ - Aws 
+
+I tend to avoid these personally because I cannot remember to "turn the lights off" when I am done. Some of them provide access to decent GPU's at less than $0.50/hr, but if you forget to turn them off you may find yourself with a $375.00 bill at the end of the month.  A 11 Gb GTX1080 Ti graphics card can be bought for around https://www.newegg.com/Product/Product.aspx?Item=N82E16814137111[$750] and they are also great for gaming apparently if that is your thing. 
+
+You can use the same docker image with a GPU, but you must install https://github.com/NVIDIA/nvidia-docker[nvidia-docker] and use that instead of docker to start your container. 
+**Your host machine must have the correct nvidia drivers and cuda runtime installed**. 
+====
+
+
 
 
 = Fork and Watch this repo 
