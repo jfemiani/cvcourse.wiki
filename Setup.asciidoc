@@ -1,6 +1,6 @@
 = Preferred Setup 
 
-My preference is that you each setup your systems to use [Docker](https://docker-curriculum.com/), which will allow the entire class to use the same virtual machine that I have configured to work properly in this https://github.com/jfemiani/cvcourse/blob/master/docker/Dockerfile[Dockerfile]. 
+My preference is that you each setup your systems to use https://docker-curriculum.com/[Docker], which will allow the entire class to use the same virtual machine that I have configured to work properly in this https://github.com/jfemiani/cvcourse/blob/master/docker/Dockerfile[Dockerfile]. 
 
 [WARNING]
 ====
