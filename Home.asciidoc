@@ -1,72 +1,132 @@
 = Welcome to the cvcourse wiki!
 By John C. Femiani {femianjc@miamioh.edu}
 
-== Description
-This is an introduction to computer vision applied to images and video. Topics including sensors and image formation, camera geometry, signal processing, feature detection,  tracking and motion estimation, scene understanding, image classification, segmentation, object detection, and deep learning. 
+ifdef::env-github[]
+:tip-caption: :bulb:
+:note-caption: :information_source:
+:important-caption: :heavy_exclamation_mark:
+:caution-caption: :fire:
+:warning-caption: :warning:
+endif::[]
 
-Assignments due dates will be posted on canvas.
+
+Femiani, Fall 2018
+
+== Description
+These are course materials for an introduction to computer vision course offered at the 
+CSE Depertment at the original http://muohio.edu[Miami University] (which is in Ohio). 
+Topics include sensors and image formation, camera geometry, signal processing,
+feature detection,  tracking and motion estimation, scene understanding, 
+image classification, segmentation, object detection, and deep learning. 
+
+I plan to edit this for each offering; the official course is private and on Canvas.
+
+CAUTION: This is the omnibus (first) offering of this course and I expect to deviate from this schedule if we decide certain topics require more or less time. 
 
 == Schedule
 
+:icon: font
+
+
+.Weekly Schedule
+[cols="0,^8,2,2a,2a"]
 |===
-| Wk | Topic | Prepare | Notes
+| Wk | Topic | Read | Prepare | Notes
 
 | 1  
-| Intro 
-| CVAA 1  
-| link:Intro[intro], link:Setup[setup]
+| Intro +
+Linear Algebra & Numerical Techniques + 
+Bayesian modeling & Inference
+| link:http://szeliski.org/Book/drafts/SzeliskiBook_20100903_draft.pdf#page=23[icon:book[] CVAA 1]  +
+ link:http://szeliski.org/Book/drafts/SzeliskiBook_20100903_draft.pdf#page=757[icon:book[] CVAA A]  +
+ link:http://szeliski.org/Book/drafts/SzeliskiBook_20100903_draft.pdf#page=777[icon:book[] CVAA B]  +
+| link:labs/intro-lab.asciidoc[icon:flask[] lab1]
+| link:notes/setup.asciidoc[icon:sticky-note[] setup] +
+  link:notes/intro.asciidoc[icon:sticky-note[] intro]
 
-| 2 | Formation and Filtering
-|
-| 
+| 2 
+| Formation and Filtering
+| link:http://szeliski.org/Book/drafts/SzeliskiBook_20100904_draft.pdf#page=51[icon:book[] CVAA 2]
+| link:labs/filtering-lab.asciidoc[icon:flask[] lab2]
+| link:notes/week2.asciidoc[icon:sticky-note[] notes] 
 
-| 3 | Feature Detection and Matching
-|
+| 3 
+| Image Processing
+| link:http://szeliski.org/Book/drafts/SzeliskiBook_20100903_draft.pdf#page=121[icon:book[] CVAA 3]  
+| link:labs/image-processing-lab.asciidoc[icon:flask[] lab3]
+| link:notes/week3.asciidoc[icon:sticky-note[] notes]
+
+| 4 
+| Feature Detection and Matching
+| link:http://szeliski.org/Book/drafts/SzeliskiBook_20100903_draft.pdf#page=227[icon:book[] CVAA 4]  
+| link:labs/feature-detection-lab.asciidoc[icon:flask[] lab4] 
+| link:exams/exam1-study-guide[icon:graduation-cap[role="red"] exam1] +
+  link:notes/week4.asciidoc[icon:sticky-note[] notes]
+
+| 5 
+| Segmentation
+| link:http://szeliski.org/Book/drafts/SzeliskiBook_20100903_draft.pdf#page=289[icon:book[] CVAA 5]  
+| link:labs/segmentation-lab.asciidoc[icon:flask[] lab5]
+| link:notes/week5.asciidoc[icon:sticky-note[] notes]
+
+| 6 
+| Recognition 
+| link:http://szeliski.org/Book/drafts/SzeliskiBook_20100903_draft.pdf#page=677[icon:book[] CVAA 5]  
+| link:projects/project1.asciidoc[icon:bug[role="green"] project 1] +
+  link:labs/recognition-lab.asciidoc[icon:flask[] lab6]
+| link:notes/week6.asciidoc[icon:sticky-note[] notes]
+
+| 7 
+| Deep Learning
+| link:https://pytorch.org/tutorials/beginner/deep_learning_60min_blitz.html[icon:bookmark[] PyTorch Tutorial] 
+| link:labs/deep-learning-lab.asciidoc[icon:flask[] lab7]
+| link:notes/week7.asciidoc[icon:sticky-note[] notes]
+
+| 8 
+| Image Classification with Deep Learning
+| TBD
+| link:labs/deep-image-classification.asciidoc[icon:flask[] lab8]
+| link:exams/exam2-study-guide[icon:graduation-cap[role="red"] exam2] +
+  link:notes/week8.asciidoc[icon:sticky-note[] notes]
+
+
+| 9
+| Image Segmentation with Deep Learning
+| TBD
+| link:labs/deep-semantic-segmentation.asciidoc[icon:flask[] lab9]
+| link:notes/week9.asciidoc[icon:sticky-note[] notes]
+
+| 10 
+| Object Detection with Deep Learning
+| TBD 
+| link:labs/deep-object-detection.asciidoc[icon:flask[] lab10]
+| link:notes/week10.asciidoc[icon:sticky-note[] notes]
+
+| 11 
+| Feature-based Alignment
+| link:http://szeliski.org/Book/drafts/SzeliskiBook_20100903_draft.pdf#page=331[icon:book[] CVAA 6]  
+| link:labs/feature-based-alignment.asciidoc[icon:flask[] lab11]
+| link:notes/week11.asciidoc[icon:sticky-note[] notes]
+
+| 12
+| Dense Motion Estimation
+| link:http://szeliski.org/Book/drafts/SzeliskiBook_20100903_draft.pdf#page=403[icon:book[] CVAA 8]  
+| link:labs/dense-motion-estimation.asciidoc[icon:flask[] lab12] 
+| link:exams/exam3-study-guide.asciidoc[icon:graduation-cap[role="red"] exam3] +
+  link:notes/week12.asciidoc[icon:sticky-note[] notes]
+
+| 13 
+| Image Stitching
+| link:http://szeliski.org/Book/drafts/SzeliskiBook_20100903_draft.pdf#page=449[icon:book[] CVAA 9]  
+| link:projects/project2[icon:bug[role="green"] project 2]
 |
 
-| 4 | ...
-|link:Exam1Studyguide[exam1]
-|
-
-|5 |Machine Learning Basics
-|
-|
-
-|6 |Recognition 
-|link:Projec1[project 1]
-|
-
-|7 |...
-|
-|
-
-|8 |...
-|link:Exam2StudyGuide[exam2]
-|
-
-|9 | Deep Learning
-|
-|
-
-|10 | ...
-|
-|
-
-|11 | ...
-|
-|
-
-| 12 | ...
-|link:Exam3StudyGuide[exam3]
-|
-
-| 13 | Cameras, MultiView, Motion
-|link:Project2[project 2]
-|
-
-| 14 | ...
-|link:Exam4StudyGuide[exam4]
-|
+| 14 
+| Computational photography
+| link:http://szeliski.org/Book/drafts/SzeliskiBook_20100903_draft.pdf#page=489[icon:book[] CVAA 10]  
+| link:labs/computational-photography[icon:flask[] lab14]
+| link:exams/exam4-study-guide.asciidoc[icon:graduation-cap[role="red"] exam4] +
+  link:notes/week14.asciidoc[icon:sticky-note[] notes]
 
 4+|
 Check the https://miamioh.edu/onestop/your-records/academic-records/final-exams/final-exam-schedule/index.html#/[Final Exam Schedule Online] 
@@ -75,15 +135,15 @@ Check the https://miamioh.edu/onestop/your-records/academic-records/final-exams/
 
 == Assignments
 1.  link:ProblemSets[Labs](470) or link:Blog[Blog](570) due the second meeting of each week.
-1.  link:Project1[Project 1] due around week 6.
-1.  link:Project2[Project 2] due around week 13.
+2.  link:Project1[Project 1] due around week 6.
+3.  link:Project2[Project 2] due around week 13.
 
 == Exams
 1. link:Exam1StudyGuide[Exam 1] around week 4
 2. link:Exam2StudyGuide[Exam 2] around week 8
 3. link:Exam3StudyGuide[Exam 3] around week 12
 4. link:Exam4StudyGuide[Exam 4] around week 14
-6. (optional) Final Exam (comprehensive) will replace the low score of a previous exam. 
+5. (optional) Final Exam (comprehensive) will replace the low score of a previous exam. 
 
 == Textbook
    Required::: Szeliski's _"Computer Vision Algorithms and Applications"_ 
