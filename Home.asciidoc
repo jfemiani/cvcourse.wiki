@@ -37,12 +37,12 @@ CAUTION: This is the omnibus (first) offering of this course and I expect to dev
 | Intro +
 Linear Algebra & Numerical Techniques + 
 Bayesian modeling & Inference
-| link:http://szeliski.org/Book/drafts/SzeliskiBook_20100903_draft.pdf#page=23[icon:book[] CVAA 1]  +
- link:http://szeliski.org/Book/drafts/SzeliskiBook_20100903_draft.pdf#page=757[icon:book[] CVAA A]  +
- link:http://szeliski.org/Book/drafts/SzeliskiBook_20100903_draft.pdf#page=777[icon:book[] CVAA B]  +
-| link:labs/intro-lab.asciidoc[icon:flask[] lab1]
-| link:notes/setup.asciidoc[icon:sticky-note[] setup] +
-  link:notes/intro.asciidoc[icon:sticky-note[] intro]
+| link:http://szeliski.org/Book/drafts/SzeliskiBook_20100903_draft.pdf#page=23[CVAA 1]  +
+ link:http://szeliski.org/Book/drafts/SzeliskiBook_20100903_draft.pdf#page=757[CVAA A]  +
+ link:http://szeliski.org/Book/drafts/SzeliskiBook_20100903_draft.pdf#page=777[CVAA B]  +
+| link:labs/intro-lab.asciidoc[lab1]
+| link:notes/setup.asciidoc[setup] +
+  link:notes/intro.asciidoc[intro]
 
 | 2 
 | Formation and Filtering
