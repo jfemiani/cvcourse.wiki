@@ -1,0 +1,4 @@
+# Notes for Week 2
+
+
+link:(notes:setup)[last week] 
