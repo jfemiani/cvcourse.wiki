@@ -1,115 +1,36 @@
 = Preferred Setup 
 
-My preference is that you each setup your systems to use https://docker-curriculum.com/[Docker], which will allow the entire class to use the same virtual machine that I have configured to work properly in this https://github.com/jfemiani/cvcourse/blob/master/docker/Dockerfile[Dockerfile]. 
+== Python
+In this course we will be using https://www.anaconda.com/download[Anaconda's with Python 3] and the http://jupyter.org/[JuPytR Notebook] to develop code.  
 
-Docker may be a new concept to some of you -- docker allows you to run something similar to a virtual maching (called a container) that patches your host-machine so that it becomes a duplicate of the machine I have convigures (called an image). The image is specified via con Dockerfile, and all images are version-controlled just like sourcode in a git repository. This is an inexpensive way for software developers to make sure that the environment our code runs-on when it is deployed is as similar as possible to the environment it was developed for. It is also a good way for me to make sure that everyone in the class is using the same environment that I used when I built the hands-on labs. 
+Each of you should be able to setup Anaconda by using the https://www.anaconda.com/download[downlaod link] and following the instructions.  Please **actually read the instructions**. 
 
-In the pase docker installation has been a little bit tricky because you need to find the right version that for you host operating system, and the process of installation may be different on OSX, windows, or linux. On the plus side once you get docker installed you are good to go for this class. 
+Once Anaconda is installed, create a _virtual environment_ so that you can work on this course. 
 
+For example:
 
-[WARNING]
-====
-Miami University uses IP and DNS settings (see https://miamioh.teamdynamix.com/TDClient/KB/ArticleDet?ID=23404[MU's DNS Servers]) that conflict with docker, so you have to create this file on your computer
-
-./etc/docker/daemon.json
-[source,yaml,linenums]
+[source,bash,linenums]
 ----
-{
-   "dns":"[10.2.3.245, 134.53.13.1]",
-   "bip":"192.168.2.5/24"
-}
+conda create -n CSE470 python=3.7
+source activate CSE470
 ----
-* The `daemon.json` file is described https://docs.docker.com/v17.09/engine/userguide/networking/default_network/custom-docker0/[here]. 
-* The "bip" value may need to be changed, and should start with 10.x.x.x,  192.168.x.x, or 172.16.x.x--172.31.x.x for reasons explained https://www.ghacks.net/2011/04/29/why-your-home-router-is-192-168-1-1/[here]
-====
-
-
-[NOTE]
-====
-At some point in this class we may wish to do some deep learning. Deep learning uses largish datasets and solves huge optimiaztion problems to train neural neteorks. It is possible to do deep learening on a CPU-only setup, but it can be more than 30 times faster in practice (100s of times faster in theory) if you use a GPU to accelerate the process.
-
-Those of you who wish to do deep learning on a GPU can use a variety of cloud-based services 
-
- - Google Cloud Platform 
- - Paperspace 
- - Aws 
-
-I tend to avoid these personally because I cannot remember to "turn the lights off" when I am done. Some of them provide access to decent GPU's at less than $0.50/hr, but if you forget to turn them off you may find yourself with a $375.00 bill at the end of the month.  A 11 Gb GTX1080 Ti graphics card can be bought for around https://www.newegg.com/Product/Product.aspx?Item=N82E16814137111[$750] and they are also great for gaming apparently if that is your thing. 
-
-You can use the same docker image with a GPU, but you must install https://github.com/NVIDIA/nvidia-docker[nvidia-docker] and use that instead of docker to start your container. 
-**Your host machine must have the correct nvidia drivers and cuda runtime installed**. 
-====
-
-
-
-
-= Fork and Watch this repo 
-I want you all to https://help.github.com/articles/fork-a-repo/[fork] this repo (see image:https://help.github.com/assets/images/help/repository/fork_button.jpg[Fork Button,200])  and watch it as well. 
-
-- By forking this repo, you have a personal copy that you can push changes to (please do not put public solutions to prioblem up though!). 
-- By watching this repo, you will be notified when I make changes so that you can pull them into your copy. See https://help.github.com/articles/syncing-a-fork/[Syncing a Fork]. 
-
-[IMPORTANT]
-====
-Whenever you see a problem, or want to improve something for this course, please do it on your fork and send me a https://help.github.com/articles/about-pull-requests/[Pull Request]
-====
-
-= Using the Container
-== Starting the Container
-If docker is installed, the the following script will start the container
-
-.cvcourse.bash
-[source,bash, linenums]
-----
-docker run -it \
-           -p 8888:8888 \ 
-           -v $HOME/path/for/course:/workspace \ 
-           jfemiani/cvcourse:latest 
-----
-
-I recommend that you write a shell script for that (it is a lot to remember). 
-
-- The `-it` option runs the machine with an _interactive teletype_ mode (with input and output)
-- The `-p` option publishes a port; now port `8888` on your host and port `8888` on your container are connected. 
-- The `-v` option mounts a volume from your host machine (at `$HOME/path/for/course`) to a path on you container (`/workspace`) so that any files you create or edit are available outside of the docker container. 
-
-== TMUX
-You will be running a server on the docker container, bu tyou may also want access to the terminal while the container is running. I reccomend using https://medium.com/actualize-network/a-minimalist-guide-to-tmux-13675fb160fa[`tmux`] when your container starts so that you can have multiple terminals.
-
-:experimental:
-:commandkey: &#8984;
- 
-- When your container runs, start by typing `tmux`
-- Press kbd:[{commandkey} + b] or kbd:[Ctrl + b] and then kbd:[c]  to create additional terminals (shown at the bottom of your screen)
-- kbd:[{commandkey} + b] or kbd:[Ctrl + b] and then a number kbd:[0] through kbd:[9] to select a terminal
-
-It is also possible to split the window horizontally and vertically etc.
 
 == Jupyter Notbooks
-
-In one of the tmux screens of your docker container, type
-
 [source,bach,linenums]
 ====
-cd /workspace
-jupyter notebook --allow-root
+jupyter notebook
 ====
 
 and click on the URL that it displays in order to open the notebook. 
 
-== Python
-In this course we will be using https://www.anaconda.com/download[Anaconda's with Python 3] and the http://jupyter.org/[JuPytR Notebook] to develop code.  
+==  Fork This
 
-I encourage you to explore creating and working with jupyter notebook to edit and display python code. 
-
-== Clone Your Fork
-
-At this point in time (if you have not done so already) you should go to tmux and choose a screen with a prompt available, and then clone _your own fork_ of this repo. 
+At this point in time (if you have not done so already) you should fork this repository on github and clone _your own fork_ of this repo. 
 
     cd /workspace
     git clone yourgitid/cvcourse 
 
-Now you can go toyour browser and interact will all of the nutebooks I plan to share in this cours!
+Now you can go to your browser and interact with all of the notebooks I plan to share in this course!
 
 
 
