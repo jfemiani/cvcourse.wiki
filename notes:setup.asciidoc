@@ -29,6 +29,10 @@ At this point in time (if you have not done so already) you should fork this rep
 
     cd /workspace
     git clone yourgitid/cvcourse 
+    git remote add upstream https://github.com/jfemiani/cvcourse.git
+    git pull upstream master
+
+
 
 Now you can go to your browser and interact with all of the notebooks I plan to share in this course!
 
