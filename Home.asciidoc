@@ -37,18 +37,18 @@ CAUTION: This is the omnibus (first) offering of this course and I expect to dev
 | Intro +
 Linear Algebra & Numerical Techniques + 
 Bayesian modeling & Inference
-| link:http://szeliski.org/Book/drafts/SzeliskiBook_20100903_draft.pdf#page=23[CVAA 1]  +
- link:http://szeliski.org/Book/drafts/SzeliskiBook_20100903_draft.pdf#page=757[CVAA A]  +
- link:http://szeliski.org/Book/drafts/SzeliskiBook_20100903_draft.pdf#page=777[CVAA B]  +
-| link:labs/intro-lab.asciidoc[lab1]
-| link:notes/setup.asciidoc[setup] +
-  link:notes/intro.asciidoc[intro]
+| link:http://szeliski.org/Book/drafts/SzeliskiBook_20100903_draft.pdf#page=23[CV 1]  +
+ link:http://szeliski.org/Book/drafts/SzeliskiBook_20100903_draft.pdf#page=757[CV A]  +
+ link:http://szeliski.org/Book/drafts/SzeliskiBook_20100903_draft.pdf#page=777[CV B]  +
+| link:labs/intro-lab[lab1]
+| link:notes/setup[setup] +
+  link:notes/intro[intro]
 
 | 2 
 | Formation and Filtering
-| link:http://szeliski.org/Book/drafts/SzeliskiBook_20100904_draft.pdf#page=51[icon:book[] CVAA 2]
-| link:labs/filtering-lab.asciidoc[icon:flask[] lab2]
-| link:notes/week2.asciidoc[icon:sticky-note[] notes] 
+| link:http://szeliski.org/Book/drafts/SzeliskiBook_20100904_draft.pdf#page=51[CVAA 2]
+| link:labs/filtering-lab[lab2]
+| link:notes/week2[notes] 
 
 | 3 
 | Image Processing
