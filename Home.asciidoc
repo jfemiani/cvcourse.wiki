@@ -41,7 +41,7 @@ Bayesian modeling & Inference
  link:http://szeliski.org/Book/drafts/SzeliskiBook_20100903_draft.pdf#page=757[CV A]  +
  link:http://szeliski.org/Book/drafts/SzeliskiBook_20100903_draft.pdf#page=777[CV B]  +
 | link:labs/intro-lab[lab1]
-| link:notes/setup[setup] +
+| link:notes:setup[setup] +
   link:notes/intro[intro]
 
 | 2 
